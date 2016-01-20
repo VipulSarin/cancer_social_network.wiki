@@ -1,5 +1,7 @@
+Welcome to the cancer_social_network wiki! You will see screenshots below of various pages of the social network.
+
 The Login Page - 
-![Login Page](https://github.com/VipulSarin/cancer_social_network/blob/master/screenshots/login.jpg)Welcome to the cancer_social_network wiki!
+![Login Page](https://github.com/VipulSarin/cancer_social_network/blob/master/screenshots/login.jpg)
 
 The Home Page - 
 ![Home Page](https://github.com/VipulSarin/cancer_social_network/blob/master/screenshots/home_page.jpg)
